@@ -157,7 +157,6 @@ Développement d'un jeu de memory en **HTML, CSS et JavaScript**, réalisé dura
 Un stage, une collaboration ou simplement une question ? N'hésitez pas à m'écrire :
 
 - 📧 [borispautonnier@gmail.com](mailto:borispautonnier@gmail.com)
-- 📱 06 68 06 89 35
 - 🔗 [LinkedIn](https://www.linkedin.com/in/borispautonnier-8bb766449)
 
 > Motivé, persévérant et passionné, je serais ravi de mettre mes compétences au service de votre équipe. 🚀
